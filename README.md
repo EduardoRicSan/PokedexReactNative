@@ -5,6 +5,11 @@ deliberately small dependency footprint. Lists the first generation of
 Pokémon from [PokéAPI](https://pokeapi.co), with a detail screen, offline
 caching, pagination, and pull-to-refresh.
 
+## Preview
+
+![React Native App iOS & Android](assets/pokedexRN.gif)
+
+
 ## Getting started
 
 **Requirements:** Node **22.13+** (LTS "Jod" or newer — react-native
